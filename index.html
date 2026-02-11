@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming & Diversité - Association</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎮</span>
+                <span class="logo-text">Gaming<span class="highlight">Plus</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#association" class="nav-link">L'Association</a></li>
+                <li><a href="#valeurs" class="nav-link">Nos Valeurs</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>✨ Nouvelle communauté</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-delay="0">Gaming pour</span>
+                <span class="title-line gradient-text" data-delay="100">Tous & Toutes</span>
+            </h1>
+            <p class="hero-subtitle" data-delay="200">
+                Une association dédiée à promouvoir la diversité et l'inclusion dans l'univers du jeu vidéo. 
+                Parce que le gaming est pour tout le monde.
+            </p>
+            <div class="hero-buttons" data-delay="300">
+                <a href="#association" class="btn btn-primary">
+                    Découvrir
+                    <span class="btn-arrow">→</span>
+                </a>
+                <a href="#blog" class="btn btn-secondary">
+                    Nos activités
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Section Association -->
+    <section id="association" class="association">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Qui sommes-nous</span>
+                <h2 class="section-title">L'Association</h2>
+            </div>
+            <div class="association-grid">
+                <div class="association-card" data-scroll>
+                    <div class="card-icon">🎯</div>
+                    <h3>Notre Mission</h3>
+                    <p>Créer un espace inclusif où chaque personne, quelle que soit son identité, peut s'épanouir dans sa passion pour le jeu vidéo.</p>
+                </div>
+                <div class="association-card" data-scroll>
+                    <div class="card-icon">🌍</div>
+                    <h3>Notre Vision</h3>
+                    <p>Un monde gaming où la diversité est célébrée et où chacun·e trouve sa place dans la communauté.</p>
+                </div>
+                <div class="association-card" data-scroll>
+                    <div class="card-icon">🤝</div>
+                    <h3>Nos Actions</h3>
+                    <p>Événements, tournois inclusifs, sensibilisation, et création de contenus pour valoriser toutes les voix du gaming.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Valeurs -->
+    <section id="valeurs" class="values">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-tag">Ce qui nous guide</span>
+                <h2 class="section-title">Nos Valeurs</h2>
+            </div>
+            <div class="values-list">
+                <div class="value-item" data-scroll>
+                    <div class="value-number">01</div>
+                    <div class="value-content">
+                        <h3>Inclusion</h3>
+                        <p>Nous croyons que le gaming est pour tout le monde, sans exception. Notre espace est ouvert à toutes les identités, tous les horizons.</p>
+                    </div>
+                </div>
+                <div class="value-item" data-scroll>
+                    <div class="value-number">02</div>
+                    <div class="value-content">
+                        <h3>Diversité</h3>
+                        <p>La richesse de notre communauté vient de la diversité de ses membres. Nous célébrons toutes les différences.</p>
+                    </div>
+                </div>
+                <div class="value-item" data-scroll>
+                    <div class="value-number">03</div>
+                    <div class="value-content">
+                        <h3>Respect</h3>
+                        <p>Le respect mutuel est la base de notre communauté. Nous combattons activement toute forme de discrimination.</p>
+                    </div>
+                </div>
+                <div class="value-item" data-scroll>
+                    <div class="value-number">04</div>
+                    <div class="value-content">
+                        <h3>Passion</h3>
+                        <p>Le jeu vidéo nous rassemble. Notre passion commune crée des liens authentiques et durables.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Blog -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Actualités</span>
+                <h2 class="section-title">Notre Blog</h2>
+                <p class="section-description">Découvrez nos activités, événements et actualités de la communauté</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card featured" data-scroll>
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&h=600&fit=crop" alt="Tournoi">
+                        <span class="blog-category">Événement</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">15 Février 2026</span>
+                        </div>
+                        <h3 class="blog-title">Grand Tournoi Inclusif - Mars 2026</h3>
+                        <p class="blog-excerpt">Rejoignez-nous pour notre premier grand tournoi où tout le monde a sa place ! Inscriptions ouvertes dès maintenant.</p>
+                        <a href="#" class="blog-link">Lire la suite →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-scroll>
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&h=400&fit=crop" alt="Workshop">
+                        <span class="blog-category">Workshop</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">10 Février 2026</span>
+                        </div>
+                        <h3 class="blog-title">Atelier Streaming pour Débutant·es</h3>
+                        <p class="blog-excerpt">Apprenez les bases du streaming avec notre équipe de streamers expérimentés.</p>
+                        <a href="#" class="blog-link">Lire la suite →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-scroll>
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=600&h=400&fit=crop" alt="Communauté">
+                        <span class="blog-category">Communauté</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">5 Février 2026</span>
+                        </div>
+                        <h3 class="blog-title">Retour sur notre LAN Party Inclusive</h3>
+                        <p class="blog-excerpt">Plus de 100 participant·es pour une soirée gaming mémorable et bienveillante.</p>
+                        <a href="#" class="blog-link">Lire la suite →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-scroll>
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600&h=400&fit=crop" alt="Développement">
+                        <span class="blog-category">Initiative</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">1 Février 2026</span>
+                        </div>
+                        <h3 class="blog-title">Programme de Mentorat en Game Design</h3>
+                        <p class="blog-excerpt">Nouveau programme pour accompagner les talents sous-représentés dans l'industrie.</p>
+                        <a href="#" class="blog-link">Lire la suite →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Rejoignez-nous !</h2>
+                    <p>Envie de participer à nos activités ou de soutenir notre mission ? Contactez-nous !</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>contact@association.game</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <span>Discord : Gaming+</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🐦</span>
+                            <span>Twitter : @GamingPlus</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            Envoyer
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Gaming<span class="highlight">Plus</span></span>
+                </div>
+                <p class="footer-text">
+                    Une association dédiée à l'inclusion et la diversité dans le gaming.
+                </p>
+                <p class="footer-copyright">
+                    © 2026 Association Gaming & Diversité. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
